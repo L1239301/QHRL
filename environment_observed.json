@@ -1,0 +1,18 @@
+{
+  "python": "3.10.19",
+  "packages": {
+    "torch": "2.8.0+cu128",
+    "torchvision": "0.23.0+cu128",
+    "numpy": "2.2.6",
+    "pyyaml": "6.0.3",
+    "pycocotools": "2.0.11",
+    "pillow": "12.0.0",
+    "opencv-python": "4.12.0.88",
+    "matplotlib": "3.10.8",
+    "polars": "1.39.3",
+    "scipy": "1.15.3",
+    "ultralytics-thop": "2.0.18",
+    "psutil": "7.2.2"
+  },
+  "role": "Author environment observed during release preparation, not an assertion that every package was unchanged throughout historical training."
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "configuration": "baseline_seed0",
+    "reference_record": "j046",
+    "seed": 0,
+    "validation_membership": "historical",
+    "checkpoint_policy": "Validation-selected best.pt; no Test-based checkpoint selection"
+  },
+  {
+    "configuration": "baseline_seed21",
+    "reference_record": "j047",
+    "seed": 21,
+    "validation_membership": "historical",
+    "checkpoint_policy": "Validation-selected best.pt; no Test-based checkpoint selection"
+  },
+  {
+    "configuration": "baseline_seed42",
+    "reference_record": "j054",
+    "seed": 42,
+    "validation_membership": "historical",
+    "checkpoint_policy": "Validation-selected best.pt; no Test-based checkpoint selection"
+  },
+  {
+    "configuration": "full_seed0",
+    "reference_record": "j048",
+    "seed": 0,
+    "validation_membership": "historical",
+    "checkpoint_policy": "Validation-selected best.pt; no Test-based checkpoint selection"
+  },
+  {
+    "configuration": "full_seed21",
+    "reference_record": "j049",
+    "seed": 21,
+    "validation_membership": "historical",
+    "checkpoint_policy": "Validation-selected best.pt; no Test-based checkpoint selection"
+  },
+  {
+    "configuration": "full_seed42",
+    "reference_record": "j018",
+    "seed": 42,
+    "validation_membership": "clean",
+    "checkpoint_policy": "Validation-selected best.pt; no Test-based checkpoint selection"
+  },
+  {
+    "configuration": "qh_only_seed42",
+    "reference_record": "j055",
+    "seed": 42,
+    "validation_membership": "historical",
+    "checkpoint_policy": "Validation-selected best.pt; no Test-based checkpoint selection"
+  },
+  {
+    "configuration": "lrdi_only_seed42",
+    "reference_record": "j058",
+    "seed": 42,
+    "validation_membership": "historical",
+    "checkpoint_policy": "Validation-selected best.pt; no Test-based checkpoint selection"
+  }
+]
