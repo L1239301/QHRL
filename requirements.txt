@@ -1,0 +1,3 @@
+ultralytics==8.4.37
+pycocotools==2.0.11
+PyYAML==6.0.3
