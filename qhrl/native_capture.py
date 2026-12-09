@@ -3,6 +3,10 @@ import json
 from pathlib import Path
 from typing import Any, Mapping, Sequence
 
+# Evaluation settings used by scripts/evaluate.py.
+IMAGE_SIZE = 640
+BATCH_SIZE = 8
+
 def xyxy_to_xywh(values: Sequence[float]) -> list[float]:
     if len(values) != 4:
         raise ValueError("xyxy must contain four values.")
