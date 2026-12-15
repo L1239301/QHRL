@@ -1,4 +1,4 @@
-# QHRL YOLO
+# QHRL
 
 Core training and evaluation code for **QHRL: Fine-grained ship detection in optical remote sensing imagery with quality-guided hard image replay and local residual refinement**.
 
