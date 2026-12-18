@@ -9,13 +9,15 @@ EPOCHS=300
 
 
 def main():
-    import yaml
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--config',type=Path,default=ROOT/'configs/training/full_seed42.yaml')
+    parser.add_argument('--config', type=Path, required=True,
+                        help='Training YAML from configs/training or your own configuration')
     parser.add_argument('--dataset-root',type=Path,default=ROOT/'outputs/dataset')
     parser.add_argument('--data',type=Path,help='Explicit generated dataset YAML, e.g. a newly mined replay policy')
     parser.add_argument('--device',default='0')
     args=parser.parse_args()
+
+    import yaml
     case=yaml.safe_load(args.config.read_text(encoding='utf-8'))
     from qhrl.runtime import configure
     configure(case['seed'])
